@@ -1,0 +1,16 @@
+{
+ "version": "1.0.6",
+ "built": 1796265200,
+ "notes": "- On one panel, the full-screen game always shows both scores\n- Each team's timeouts show as bars, like the bigger boards, instead of \"TO 3-3\"\n- The full-screen game shows the game's stats too (basketball: shots made and fouls, with the bonus in amber)\n- Setup can take your street address or ZIP for your location\n- Plane alerts only show a route when the plane is really flying it",
+ "firmware": {
+  "file": "tally-firmware-1.0.6.bin",
+  "size": 3440832,
+  "sha256": "d6fd3624eccbc19d79629af97969b31dce3361310c594821afd3f6f9215d69e7"
+ },
+ "files": {
+  "file": "tally-files-1.0.6.pack",
+  "size": 868438,
+  "sha256": "d85c18e07528b77963fb09f82cb6fea5a713ed256e22608a39ba29117fa8b5a3"
+ },
+ "signature": "MEUCIDOBK9kI2AskGsvruAjG+ODnPO2bQj6dyYYQGLYi+P1YAiEApfHg+yLkPlamwyROOBaG7t1W8ZQ9EfOBVntdSs3Txs4="
+}

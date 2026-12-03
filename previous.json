@@ -1,0 +1,16 @@
+{
+ "version": "1.0.5",
+ "built": 1796263749,
+ "notes": "- Setup can take your street address or ZIP, so plane alerts and the weather center on your home, not the middle of town\n- Plane alerts no longer show a made-up route",
+ "firmware": {
+  "file": "tally-firmware-1.0.5.bin",
+  "size": 3438720,
+  "sha256": "7c44016c6e4abd89d2dda38588df5e366164ba67cca312e30ad1d23983487b80"
+ },
+ "files": {
+  "file": "tally-files-1.0.5.pack",
+  "size": 868439,
+  "sha256": "4058be7c611a496ebed52d3e9e8fc7eefcecaaf1cf3c4392f03be9cf80613944"
+ },
+ "signature": "MEUCIQDLyBMIJCEzlYO0gyryk54zEer8lmA6eqIr7xjYw89KnQIgAkFZq+5qdj/bbBSTiEekCfXgglBHBmuEuUYUDOBC0xY="
+}

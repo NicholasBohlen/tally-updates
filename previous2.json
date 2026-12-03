@@ -1,0 +1,16 @@
+{
+ "version": "1.0.4",
+ "built": 1796263236,
+ "notes": "- Plane alerts no longer show a made-up route: a flight's route shows only when the plane is actually on the way between those airports",
+ "firmware": {
+  "file": "tally-firmware-1.0.4.bin",
+  "size": 3438720,
+  "sha256": "04c2b374ed1332a522252ca2e642be385d2e0301d20be14f75ca86ce2fde020e"
+ },
+ "files": {
+  "file": "tally-files-1.0.4.pack",
+  "size": 867563,
+  "sha256": "2a3fe326c21ac384d169ba216322feba45bd1de43b266786073e38ac47abb239"
+ },
+ "signature": "MEUCIQDNb9ftcRo6dSf5l6I7ve/xpRCE8WP8vlLQKdkZWSsBpgIgdrKmWrFRGkwZsCKhrD6R4mwHqG+9/Jt7V6T12DVuz4o="
+}
