@@ -1,0 +1,16 @@
+{
+ "version": "1.0.14",
+ "built": 1797090798,
+ "notes": "- Panel color match: tap Match automatically and take a photo of the board with your phone; it works out each panel's correction, a second photo checks it, and Save keeps it\n- Fixed the panel color test freezing the board (it now runs at a safe brightness)\n- Fixed games going away once they start or finish when ESPN leaves them off a team's page (NCAA volleyball tournament, bowl games, FCS playoffs)\n- Pin a game to just one panel: with two or more panels, a game you pin from the Remote can take one panel while the rest keep rotating",
+ "firmware": {
+  "file": "tally-firmware-1.0.14.bin",
+  "size": 3458416,
+  "sha256": "a2aeb0e5512b228d5cdffe4663b04a471fb353f979d31b566b0e8d026d4ff86e"
+ },
+ "files": {
+  "file": "tally-files-1.0.14.pack",
+  "size": 874755,
+  "sha256": "5a4386be61acea2bd069f2438371076156563d25e812a6ea0e482a0c914b00b4"
+ },
+ "signature": "MEQCIEvpQ+rrV/OKMW0MjCw6CaFN9zqeKhu0+Pe+/j8kisW2AiBLHQHfvNtxAPs6is0g76wfZR6MCOyQDl044KCpzuNiWw=="
+}

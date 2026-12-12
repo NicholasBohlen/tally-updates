@@ -1,0 +1,16 @@
+{
+ "version": "1.0.15",
+ "built": 1797095900,
+ "notes": "- Panel color match by eye: the board shows white and you tap how one panel looks next to the other (bluer, yellower, greener, pinker, brighter, dimmer) until they match, then Save\n- Matching from a photo now works even when the camera shows bands across the LEDs",
+ "firmware": {
+  "file": "tally-firmware-1.0.15.bin",
+  "size": 3458416,
+  "sha256": "546acbcfe9e9fed62e1e41936532cc74f7c39a45a8c98e58afc7d0f31c99ea0f"
+ },
+ "files": {
+  "file": "tally-files-1.0.15.pack",
+  "size": 876328,
+  "sha256": "46065a336f997ee10ac78bf3f336e838c67311a732a1ef3f6965bb255a9a8d8a"
+ },
+ "signature": "MEQCIG7ryZDZlDXYBRczl/GGGHlvS1AjZh0YqMIiAj8qjEn4AiBGwphmDBIU1N/zHNF+S0YhdcD9Vx2nJiLExk52huj6OQ=="
+}

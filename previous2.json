@@ -1,0 +1,16 @@
+{
+ "version": "1.0.13",
+ "built": 1797044159,
+ "notes": "- Fixed games going away once they start or finish when ESPN leaves them off a team's page (NCAA volleyball tournament, bowl games, FCS playoffs): the board now looks the game up directly, all the way to the final\n- Pin a game to just one panel: with two or more panels, a game you pin from the Remote can take one panel while the rest keep rotating\n- Match two panels' colors: Settings > Panels > Brightness has a color test and red, green and blue sliders for each panel",
+ "firmware": {
+  "file": "tally-firmware-1.0.13.bin",
+  "size": 3458336,
+  "sha256": "99093c35bb526c9232178f85a1f22276bf106d716a24c15abc25aeea3517f2a8"
+ },
+ "files": {
+  "file": "tally-files-1.0.13.pack",
+  "size": 872693,
+  "sha256": "0c85b7ec852afeae537baaa568861c39e8aec655afaa3b4a2f7aab514cc91062"
+ },
+ "signature": "MEYCIQDlR3oYENL28RIlBq8Pv2Q1cwtcR0Tir9vVRh35VkNMKwIhAIRp9wyl0C6Qj9s4q3MWN3aJh6MsZr3tlMv4SGvLmfzS"
+}
