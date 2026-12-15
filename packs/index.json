@@ -1,0 +1,20 @@
+{
+ "packs": [
+  {
+   "name": "nebraska",
+   "title": "Nebraska Huskers",
+   "version": 1,
+   "file": "nebraska.json.gz",
+   "size": 22933,
+   "sha256": "135e2b9bda07d898e3ce97294bfb97ccb6a8f13b4ad727c6dd0b2d87a8bdd84a",
+   "teams": [
+    "college_football_158",
+    "college_basketball_158",
+    "college_baseball_99",
+    "college_volleyball_158",
+    "college_womens_basketball_158"
+   ]
+  }
+ ],
+ "signature": "MEQCIED9Hb7N8eDNw8w3x0oTKM+npgVYnAgCNZSD5lxV97LkAiANKm9QEJvknTzjm+2eLS1y2Y6Muw2ClGloIX+dIY9F0A=="
+}

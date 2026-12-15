@@ -1,0 +1,16 @@
+{
+ "version": "1.0.25",
+ "built": 1797265860,
+ "notes": "- Updates now come from Tally's own update site",
+ "firmware": {
+  "file": "tally-firmware-1.0.25.bin",
+  "size": 3477024,
+  "sha256": "2f75b3f657650c5dd8bbb56fcd1b2a3b519d86a39c71a157dc87d76ddeba7d21"
+ },
+ "files": {
+  "file": "tally-files-1.0.25.pack",
+  "size": 877143,
+  "sha256": "757c43403d754afc51b206e25beac8a4428a34f5fb961cb1188438e731e78b2b"
+ },
+ "signature": "MEUCIQD6fuW89YnzxokJdjhHJkfMTB63PkQwCmNUWXF9zs3KDAIgT7FBYIrivr2ID3vuLGHfyX6lwwykDf3NpWPzsL/dwrQ="
+}

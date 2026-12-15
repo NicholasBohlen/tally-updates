@@ -1,0 +1,16 @@
+{
+ "version": "1.0.26",
+ "built": 1797267024,
+ "notes": "- More reliable saving: backups, restores, profiles and settings changes are all-or-nothing, and a failed save never loses what was there\n- Phone alerts that fail to send are tried again\n- Safer factory reset and crash recovery: your settings are never lost without a backup",
+ "firmware": {
+  "file": "tally-firmware-1.0.26.bin",
+  "size": 3482176,
+  "sha256": "d5a14f2270bd6949f29e9b383c8ccc4610050002e04d6dbb66d04c2d21488691"
+ },
+ "files": {
+  "file": "tally-files-1.0.26.pack",
+  "size": 877144,
+  "sha256": "06279d025aeb7eaa22b6bdaeee74d6805f8c9ab823f89f31dd3cab9606fccf76"
+ },
+ "signature": "MEYCIQCQHR+kzWSoBc3nr3ffCpJkMeEVDIVE5AY7lxtTKQuvrAIhAL9AVMtsEBXKHIw7ukUJC+5C2Pb8RmNmer+wUHiP7D6S"
+}

@@ -1,0 +1,16 @@
+{
+ "version": "1.0.24",
+ "built": 1797264973,
+ "notes": "- A board stuck loading now finds and installs its fix by itself, and says so on the panel\n- Updates sent over Wi-Fi are all or nothing: if one stops partway, the board puts its files back as they were\n- Saves that can't be completed now say so (logins, sign-ins, profiles, logos, pictures, pick'em and more) instead of seeming to work\n- Fixed \"which way is up\" and the settings page's previews on boards since 1.0.11\n- Security and reliability fixes",
+ "firmware": {
+  "file": "tally-firmware-1.0.24.bin",
+  "size": 3477040,
+  "sha256": "05b612c0f8e680cd48cba74f6dda8ddecc898856a4f3f12a8572dc5fff8ec4c4"
+ },
+ "files": {
+  "file": "tally-files-1.0.24.pack",
+  "size": 877144,
+  "sha256": "d40c1a9005546eecbb94accb74abd0b1611a425364fbe1203a62c7a49c17a65e"
+ },
+ "signature": "MEUCIQDBzRBjdRxN6ncf8QmCa6X61LgtZy43QXAv0hpMpL39HQIgHFTfOb5VAEbC+QXQy7G82mvrkgWx8sM43z9OQecELFk="
+}

@@ -1,0 +1,16 @@
+{
+ "version": "1.0.22",
+ "built": 1797260288,
+ "notes": "- Fixed the board staying on its loading screen after 1.0.21",
+ "firmware": {
+  "file": "tally-firmware-1.0.22.bin",
+  "size": 3468016,
+  "sha256": "10d1b0ca792bc5b25ff64e95b9c4dfeb5b722a7f169dc3e6e94c4c4bec4b9e67"
+ },
+ "files": {
+  "file": "tally-files-1.0.22.pack",
+  "size": 877049,
+  "sha256": "1d430c40d9305b8fa8e6fdb3fec7e8c311780f4710793428540a862465dc8f55"
+ },
+ "signature": "MEQCIDYyIj1zxvq8051757l4FXot/qZIXC51yxhqSHul7bB4AiB+XtEAsZxhyd+EmWcGb8IAXY1yR+Rf7T/TXJpXzQKzkA=="
+}

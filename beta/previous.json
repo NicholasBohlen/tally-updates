@@ -1,0 +1,16 @@
+{
+ "version": "1.0.23",
+ "built": 1797263995,
+ "notes": "- A board stuck loading now finds and installs its fix by itself, and says so on the panel\n- Updates sent over Wi-Fi are all or nothing: if one stops partway, the board puts its files back as they were\n- Tighter checks on which files an update may change",
+ "firmware": {
+  "file": "tally-firmware-1.0.23.bin",
+  "size": 3471936,
+  "sha256": "3fb1cf0eb5cb4b21d0d7b2b5d908a89b2c571531f72a196f0765f26a30102ce4"
+ },
+ "files": {
+  "file": "tally-files-1.0.23.pack",
+  "size": 877049,
+  "sha256": "4f774648b2396f86ed0fe0c97819a27b3cccc0c9cf24a54c85c449613edda303"
+ },
+ "signature": "MEQCIEgRiSA5fQnyOCPpvDQOATs6Uc9kiFJVr5z/C2W7+JzuAiBENZGEHjfxJe9a++Hw4LthyHAdq99CdwhfaxJaklp5VQ=="
+}
